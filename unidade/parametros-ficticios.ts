@@ -1,0 +1,42 @@
+/**
+ * Parâmetros de preço INVENTADOS para o trabalho. Não correspondem aos valores de nenhuma empresa.
+ */
+export const parametrosFicticios = {
+  areaTierBounds: ['8.00', '20.00', '35.00', '60.00'] as const,
+  saleDivisor: '0.750000',
+  payoutDivisor: '0.500000',
+  taxRate: '0.100000',
+  adminRate: '0.050000',
+  commissionChargeRate: '0.200000',
+  removalFactor: '0.300000',
+  holidayFactor: '0.250000',
+  minMarginRate: '0.200000',
+  ownInstallerDailyCost: '200.00',
+  freelanceDailyCost: '240.00',
+  freelanceDailyPrice: '300.00',
+  helperDailyCost: '120.00',
+  helperDailyPrice: '160.00',
+  kmCostPerKm: '1.00',
+  kmPricePerKm: '2.00',
+  mealPrice: '30.00',
+  documentationCost: '50.00',
+  nightSurcharge: '0.00',
+  technicalVisitPrice: '200.00',
+  technicalVisitTravelFee: '20.00',
+  scaffoldDailyPrice: '300.00',
+  artPrice: '500.00',
+  aprPrice: '400.00',
+  tstPrice: '600.00',
+  producerSurchargeFactor: '0.500000',
+  quoteValidityDays: 10,
+  areaPerInstaller: '15.00',
+  priceTable: [
+    {
+      name: 'Adesivo Dia',
+      isNight: false,
+      isHeight: false,
+      tiers: ['50.00', '45.00', '40.00', '35.00', '30.00'],
+      minimumCharge: '300.00',
+    },
+  ],
+};
